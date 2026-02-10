@@ -1,4 +1,4 @@
-# **Pre‑requisites for Installing IBM DataStage on IBM Cloud Pak for Data (CP4D)**  
+
  
 ##### Below is a comprehensive checklist that combines the core technical, licensing, and operational requirements you must satisfy before you can successfully deploy IBM DataStage (the **DataStage engine** that lives inside the **DataStage Service**) on an IBM Cloud Pak for Data instance. The list is organized into logical groups and includes recommended best‑practice settings to help you avoid common pitfalls.
  
